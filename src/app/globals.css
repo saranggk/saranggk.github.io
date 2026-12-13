@@ -36,7 +36,6 @@ a:focus-visible {
 
 /* About: linked names, the spotlight dim, and the pop-up card */
 
-.about h1,
 .about p {
   transition: color 220ms ease;
 }
@@ -53,7 +52,6 @@ a:focus-visible {
   border-bottom-color: var(--color-amber);
 }
 
-.about[data-dim] > h1,
 .about[data-dim] .prose-body p,
 .about[data-dim] .prose-body .lk {
   color: var(--color-dim);
@@ -102,7 +100,7 @@ a:focus-visible {
 }
 @media (hover: hover) {
   .hover-hint {
-    display: inline;
+    display: block;
   }
 }
 

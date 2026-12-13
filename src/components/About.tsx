@@ -1,7 +1,7 @@
 "use client";
 
 import { useId, useRef, useState } from "react";
-import { about, cards, site, type Card, type CardId } from "@/lib/site";
+import { about, cards, type Card, type CardId } from "@/lib/site";
 
 const CARD_WIDTH = 340;
 
@@ -30,11 +30,7 @@ export function About() {
 
   return (
     <div ref={box} className="about relative" data-dim={open ? "" : undefined}>
-      <h1 className="mb-10 font-serif text-[clamp(2.5rem,6vw,4rem)] leading-[1.02] font-normal tracking-[-0.02em]">
-        {site.name}
-      </h1>
-
-      <div className="prose-body flex flex-col gap-8 text-[clamp(1.375rem,2.9vw,1.875rem)] leading-[1.5]">
+      <div className="prose-body flex flex-col gap-6 text-[clamp(1.125rem,1.9vw,1.3125rem)] leading-[1.65]">
         {about.map((paragraph, i) => (
           <p key={i}>
             {paragraph.map((segment, j) =>
